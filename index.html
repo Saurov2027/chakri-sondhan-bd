@@ -1,6 +1,8 @@
 
 <!DOCTYPE html>
 <html lang="bn">
+ <link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#073b4c">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,6 +24,13 @@ h1{font-size:25px;margin:0 0 6px}header p{margin:0;color:#d8f5f1;font-size:13px}
 a{color:inherit}
 </style>
 </head>
+ <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js");
+  });
+}
+</script>
 <body>
 <header><h1>চাকরি সন্ধান BD</h1><p>বাংলাদেশ ও বিদেশের চাকরির তথ্য — সহজে খুঁজুন, বিজ্ঞপ্তি দেখে আবেদন করুন</p></header>
 <main class="wrap">
